@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrolan</title>
+     <style>
+         body {
+             background-color: palevioletred;
+             
+             font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+         }
+
+         .container-1 h2 {
+             font-size: 32px;
+             color: white;
+             text-align: center;
+         }
+
+         .text {
+             margin-top: 50px;
+             display: flex;
+             justify-self: center;
+             align-items: center;
+             gap: 20px;
+             padding-left: 50px;
+             color: white;
+             font-size: 20px;
+         }
+
+         .text img  {
+             width: 14%;
+             border-radius: 20px;
+         }
+
+         .container-2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-direction: row-reverse;
+            font-size: 20px;
+            color: white;
+            margin: 50px;
+            margin-left: 50px;
+         }
+
+         .container-2 img{
+             width: 14%;
+             border-radius: 20px;
+            
+         }
+
+             .container-3 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            font-size: 20px;
+            color: white;
+            margin: 50px;
+         }
+
+         .container-3 img {
+             width: 14%;
+             border-radius: 20px;
+             
+         }
+         
+         .container-4 {
+             display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-direction: row-reverse;
+            font-size: 20px;
+            color: white;
+            margin: 50px;
+            margin-left: 50px;
+        
+         }
+
+         .container-4 img {
+            
+            width: 14%;
+            border-radius: 20px;
+
+         }
+
+         @keyframes slideLeft {
+    from {
+        transform: translateX(-80px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideRight {
+    from {
+        transform: translateX(80px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* chat dari kiri */
+.text,
+.container-3 {
+    animation: slideLeft 2s ease forwards;
+}
+
+/* chat dari kanan */
+.container-2,
+.container-4 {
+    animation: slideRight 2s ease forwards;
+}
+
+     </style>
+</head>
+<body>
+     <div class="container-1">
+        <h2>Selamat Datang Fika</h2>
+        <div class="text">
+        <img src="gambar/Bubu_Dudu (1).jpg" alt="">
+        <p>Halo Apakah Ada Fika Yang Lagi Di Makassar</p>
+        </div>
+     </div>
+
+     <div class="container-2">
+        <img src="gambar/Bubu_Dudu.jpg" alt="">
+        <p>Iya Aku Di Makassar Kamu Siapa</p>
+     </div>
+
+     <div class="container-3">
+        <img src="gambar/Dudu_Bubu.jpg" alt="">
+        <p>Aku Orang Gila Kamu Juga Gila kan</p>
+     </div>
+
+     <div class="container-4">
+        <img src="gambar/download.jpg" alt="">
+        <p>Pala Bapak Kau</p>
+     </div>
+</body>
+</html>
